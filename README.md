@@ -11,6 +11,7 @@
   5-UX (User Experience) cuida da jornada, da lógica e do sentimento.UI (User Interface) cuida da estética, das cores e das telas.
 
 UX/UI na prática
+
 1-Teclado correto no celular: Configure o sistema para abrir o teclado numérico quando o campo pedir telefone ou CPF, e o teclado com @ quando pedir e-mail.  
 
 2-Contraste de fontes: Use tamanhos e pesos bem diferentes para o que importa. Títulos devem ser grandes e em negrito; textos de apoio devem ser menores e mais finos.
